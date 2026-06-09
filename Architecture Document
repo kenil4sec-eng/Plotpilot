@@ -1,0 +1,24 @@
+PyroStat/
+├── .github/workflows/test.yml
+├── pyrostat/
+│   ├── __init__.py
+│   ├── data_explorer.py
+│   ├── descriptive.py
+│   ├── visualizer.py
+│   ├── distributions.py
+│   ├── inference.py
+│   └── dashboard.py
+├── tests/
+│   └── test_basic.py
+├── examples/
+│   ├── iris_demo.ipynb
+│   └── sample_output.md           ONE OUTPUT FROM REPORT
+├── docs/
+│   ├── ARCHITECTURE.md             Architecture doc
+│   ├── MANUAL.md                   User manual
+│   └── FAQ.md                      FAQ section
+├── scripts/pyrostat_cli.py
+├── requirements.txt
+├── setup.py
+├── README.md
+└── LICENSE
